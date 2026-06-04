@@ -9,7 +9,7 @@
       <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/guigu_Xiaozhi.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/yibanzhida.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
@@ -32,7 +32,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Sakura050512/guigu_Xiaozhi.git&quot;,
+    &quot;url&quot;: &quot;https://github.com/Sakura050512/yibanzhida.git&quot;,
     &quot;accountId&quot;: &quot;ae170653-1e89-458e-ad64-6954a62bc3a1&quot;
   }
 }</component>
@@ -81,7 +81,7 @@
     "Spring Boot.XiaozhiApp.executor": "Run",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/project/idea_project/java/guigu_Xiaozhi",
+    "last_opened_file_path": "D:/project/idea_project/java/yibanzhida",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -97,7 +97,7 @@
 }]]></component>
   <component name="RunManager">
     <configuration name="XiaozhiApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="guigu_Xiaozhi" />
+      <module name="yibanzhida" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.java.ai.langchain4j.XiaozhiApp" />
       <extension name="coverage">
         <pattern>
@@ -183,7 +183,7 @@
                   <entry key="roots">
                     <value>
                       <list>
-                        <option value="$PROJECT_DIR$/guigu_Xiaozhi_backend" />
+                        <option value="$PROJECT_DIR$/yibanzhida_backend" />
                       </list>
                     </value>
                   </entry>
